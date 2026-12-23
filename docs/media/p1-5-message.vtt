@@ -1,0 +1,46 @@
+WEBVTT
+
+00:01.617 --> 00:03.991
+A blinking message needs three things.
+
+00:03.991 --> 00:06.927
+Text that scrolls, a picture, and an animation.
+
+00:07.330 --> 00:11.090
+For text, tap Basic, and drag show string into on start.
+
+00:12.632 --> 00:14.666
+Tap the word, and type your message.
+
+00:15.081 --> 00:17.092
+For a picture, add show icon.
+
+00:20.637 --> 00:23.197
+For an animation, use the forever block.
+
+00:23.197 --> 00:25.501
+Add your first frame with show LEDs.
+
+00:26.367 --> 00:27.422
+Draw frame one.
+
+00:28.417 --> 00:31.822
+Add another show LEDs, and change the drawing a little.
+
+00:31.822 --> 00:32.936
+That is frame two.
+
+00:36.190 --> 00:37.315
+Watch the simulator.
+
+00:37.315 --> 00:39.058
+First the text and the picture.
+
+00:39.058 --> 00:42.375
+Then the two frames repeat, and it looks like it is moving.
+
+00:42.793 --> 00:43.443
+Your turn.
+
+00:43.443 --> 00:46.434
+Use your own words, and at least three frames.

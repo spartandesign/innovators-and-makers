@@ -1,0 +1,46 @@
+WEBVTT
+
+00:01.594 --> 00:04.282
+This is how to move a standard servo with a button.
+
+00:04.694 --> 00:06.084
+Get on button A pressed.
+
+00:10.384 --> 00:12.203
+Tap Advanced, then Pins.
+
+00:12.203 --> 00:14.324
+Drag servo write pin inside.
+
+00:20.745 --> 00:21.767
+Type the angle.
+
+00:21.767 --> 00:23.811
+I am using forty five degrees.
+
+00:24.221 --> 00:27.081
+Press and hold the button block, and choose Duplicate.
+
+00:28.290 --> 00:29.191
+Move the copy.
+
+00:29.191 --> 00:31.507
+Change A to B, and change the angle.
+
+00:36.871 --> 00:37.425
+Test it.
+
+00:37.425 --> 00:38.532
+Press A, then B.
+
+00:38.532 --> 00:41.786
+The servo in the simulator moves to each angle.
+
+00:44.600 --> 00:47.082
+A continuous servo uses the same block.
+
+00:47.082 --> 00:49.882
+But the number sets the speed and direction.
+
+00:49.882 --> 00:51.027
+Ninety means stop.

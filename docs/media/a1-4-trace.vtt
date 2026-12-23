@@ -1,0 +1,79 @@
+WEBVTT
+
+00:01.645 --> 00:02.793
+This code has a bug.
+
+00:02.793 --> 00:06.066
+The happy face should blink three times when you press A.
+
+00:06.066 --> 00:07.789
+Let's see what it really does.
+
+00:08.268 --> 00:10.409
+It looks like the face just stays on.
+
+00:10.409 --> 00:11.624
+So we trace the code.
+
+00:11.624 --> 00:13.938
+That means we check one block at a time.
+
+00:14.339 --> 00:15.068
+Block one.
+
+00:15.068 --> 00:16.453
+Repeat three times.
+
+00:16.453 --> 00:17.619
+That is correct.
+
+00:18.053 --> 00:18.853
+Block two.
+
+00:18.853 --> 00:19.654
+Show icon.
+
+00:19.654 --> 00:21.095
+The face turns on.
+
+00:21.095 --> 00:22.376
+That is correct.
+
+00:22.772 --> 00:23.600
+Block three.
+
+00:23.600 --> 00:25.258
+Pause for half a second.
+
+00:25.258 --> 00:26.363
+That is correct.
+
+00:26.761 --> 00:27.444
+Block four.
+
+00:27.444 --> 00:28.252
+Clear screen.
+
+00:28.252 --> 00:29.433
+The face turns off.
+
+00:29.433 --> 00:34.591
+But then the loop starts again right away, and the face comes back too fast to see.
+
+00:34.591 --> 00:35.648
+We found the bug.
+
+00:36.066 --> 00:38.805
+To fix it, add a pause after clear screen.
+
+00:45.275 --> 00:46.220
+Test it again.
+
+00:46.220 --> 00:47.973
+Now it blinks three times.
+
+00:51.734 --> 00:53.719
+Write each block in your tracing chart.
+
+00:53.719 --> 00:55.602
+What does it do, and is that correct?

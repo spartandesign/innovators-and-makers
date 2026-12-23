@@ -1,0 +1,46 @@
+WEBVTT
+
+00:01.604 --> 00:04.780
+Your user must be able to turn the alarm on and off.
+
+00:04.780 --> 00:06.552
+A variable can remember that.
+
+00:06.552 --> 00:07.773
+Mine is named armed.
+
+00:08.184 --> 00:10.401
+When armed is one, the alarm is on.
+
+00:10.401 --> 00:11.605
+Button A does that.
+
+00:11.605 --> 00:13.316
+Let's copy it for button B.
+
+00:13.738 --> 00:16.244
+Change A to B, and set armed to zero.
+
+00:16.244 --> 00:18.004
+Now B turns the alarm off.
+
+00:22.494 --> 00:24.779
+In forever, add an if and else block.
+
+00:24.779 --> 00:26.940
+The first question is, is it armed?
+
+00:41.680 --> 00:43.599
+Put your sensor check inside then.
+
+00:43.599 --> 00:46.195
+For now, I am showing a picture when it is on.
+
+00:47.091 --> 00:49.026
+Under else, turn everything off.
+
+00:53.603 --> 00:54.688
+Press A to arm it.
+
+00:54.688 --> 00:56.074
+Press B to turn it off.

@@ -1,0 +1,46 @@
+WEBVTT
+
+00:01.365 --> 00:04.625
+Before you use a sensor, find out what numbers it sends.
+
+00:05.024 --> 00:05.866
+Open Basic.
+
+00:05.866 --> 00:08.165
+Drag show number into forever.
+
+00:10.329 --> 00:13.416
+Open the Hummingbird drawer, and scroll to the bottom.
+
+00:13.416 --> 00:15.703
+Drag the sensor block where the zero is.
+
+00:20.957 --> 00:23.610
+Tap the first menu, and choose your sensor.
+
+00:23.610 --> 00:24.843
+I am using the dial.
+
+00:25.244 --> 00:26.771
+The next number is the port.
+
+00:26.771 --> 00:29.772
+It must match the spot where your sensor is plugged in.
+
+00:30.170 --> 00:33.485
+The simulator shows zero, because it cannot feel your sensor.
+
+00:33.485 --> 00:35.984
+You need to download the code to the real kit.
+
+00:36.400 --> 00:37.849
+On the kit, turn the dial.
+
+00:37.849 --> 00:40.357
+The number goes up, and the number goes down.
+
+00:42.177 --> 00:44.453
+Write down a low number, and a high number.
+
+00:44.453 --> 00:46.254
+You need both to pick a threshold.

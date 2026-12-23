@@ -1,0 +1,64 @@
+WEBVTT
+
+00:01.400 --> 00:03.165
+A sensor sends many numbers.
+
+00:03.165 --> 00:05.499
+How does your code decide what to do?
+
+00:05.499 --> 00:06.760
+It uses if and else.
+
+00:07.190 --> 00:07.942
+Tap Logic.
+
+00:07.942 --> 00:10.422
+Drag if, then, else into forever.
+
+00:12.681 --> 00:14.986
+Drag a compare block where it says true.
+
+00:19.330 --> 00:21.118
+Open Advanced, then Pins.
+
+00:21.118 --> 00:23.765
+Put analog read pin on the left side.
+
+00:28.173 --> 00:30.704
+Tap the sign in the middle, and choose greater than.
+
+00:31.353 --> 00:33.376
+On the right, type your threshold.
+
+00:33.376 --> 00:34.805
+I am using five hundred.
+
+00:34.805 --> 00:36.649
+Yours comes from your own test.
+
+00:37.063 --> 00:38.634
+Put one picture under then.
+
+00:44.043 --> 00:45.709
+Put a different picture under else.
+
+00:49.669 --> 00:51.730
+Tap the picture, and pick a new one.
+
+00:53.008 --> 00:55.323
+Slide pin zero past five hundred.
+
+00:55.323 --> 00:56.727
+The big heart shows.
+
+00:59.391 --> 01:02.045
+Slide it back down, and the small heart shows.
+
+01:02.045 --> 01:05.565
+The threshold is the number where your code changes its mind.
+
+01:05.986 --> 01:06.592
+Your turn.
+
+01:06.592 --> 01:10.226
+Use your own threshold, and the pictures in your directions.

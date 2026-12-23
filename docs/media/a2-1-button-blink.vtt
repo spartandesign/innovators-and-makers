@@ -1,0 +1,67 @@
+WEBVTT
+
+00:01.290 --> 00:03.892
+Let's make a picture blink when you press a button.
+
+00:03.892 --> 00:04.963
+A button is an input.
+
+00:05.376 --> 00:06.035
+Tap Input.
+
+00:06.035 --> 00:07.681
+Find the block that says:
+
+00:07.681 --> 00:09.129
+on button, A, pressed.
+
+00:09.531 --> 00:11.204
+Drag it into the workspace.
+
+00:12.996 --> 00:13.761
+Tap Basic.
+
+00:13.761 --> 00:16.748
+Drag show icon inside the button block.
+
+00:18.787 --> 00:20.219
+Next, get a pause block.
+
+00:20.219 --> 00:22.068
+Pause makes the micro bit wait.
+
+00:22.068 --> 00:24.753
+That gives your eyes time to see the picture.
+
+00:25.612 --> 00:27.889
+Tap the number, and make it five hundred.
+
+00:27.889 --> 00:29.111
+That is half a second.
+
+00:29.519 --> 00:30.939
+Now add clear screen.
+
+00:30.939 --> 00:32.428
+The picture turns off.
+
+00:36.162 --> 00:37.795
+Test it in the simulator.
+
+00:37.795 --> 00:38.774
+Press button A.
+
+00:39.181 --> 00:40.976
+The heart turns on, then off.
+
+00:40.976 --> 00:42.090
+That is one blink.
+
+00:42.501 --> 00:43.064
+Your turn.
+
+00:43.064 --> 00:45.426
+Make your picture blink two times or more.
+
+00:45.426 --> 00:48.071
+Then use button B to blink a different picture.

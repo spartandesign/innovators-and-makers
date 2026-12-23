@@ -1,0 +1,49 @@
+WEBVTT
+
+00:01.432 --> 00:04.722
+This test code shows you the number that a sensor sends.
+
+00:05.134 --> 00:07.388
+First, make a place to keep the number.
+
+00:07.388 --> 00:08.487
+That is a variable.
+
+00:08.487 --> 00:10.568
+Tap Variables, then Make a Variable.
+
+00:10.982 --> 00:12.676
+Name it Analog Sensor.
+
+00:13.554 --> 00:15.637
+Drag the set block into forever.
+
+00:17.069 --> 00:19.377
+Next, tap Advanced, then Pins.
+
+00:22.661 --> 00:25.607
+Drag analog read pin into the set block.
+
+00:26.523 --> 00:29.130
+Tap Basic, and drag show number under it.
+
+00:33.876 --> 00:35.353
+Go back to Variables.
+
+00:35.353 --> 00:37.883
+Drag Analog Sensor into show number.
+
+00:39.578 --> 00:40.508
+Check the pin.
+
+00:40.508 --> 00:44.628
+The code says P zero, so your yellow wire must be on pin zero.
+
+00:45.137 --> 00:48.036
+In the simulator, slide pin zero up and down.
+
+00:48.036 --> 00:50.161
+The number on the screen changes.
+
+00:54.231 --> 00:58.031
+Now test it with your real sensor, and write down the numbers you see.

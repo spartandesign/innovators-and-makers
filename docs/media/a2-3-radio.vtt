@@ -1,0 +1,46 @@
+WEBVTT
+
+00:01.631 --> 00:03.694
+Two micro bits can talk by radio.
+
+00:03.694 --> 00:05.695
+Both of them need the same code.
+
+00:06.107 --> 00:06.768
+Tap Radio.
+
+00:06.768 --> 00:08.881
+Put radio set group in on start.
+
+00:08.881 --> 00:10.465
+Pick your team's number.
+
+00:13.600 --> 00:17.220
+Get on button A pressed, and put radio send number inside.
+
+00:24.282 --> 00:25.689
+Choose a number to send.
+
+00:26.429 --> 00:27.553
+Now the receiver.
+
+00:27.553 --> 00:29.471
+Get on radio received number.
+
+00:33.025 --> 00:34.176
+Add show number.
+
+00:34.176 --> 00:36.624
+Then drag received number into it.
+
+00:41.730 --> 00:43.208
+Press A in the simulator.
+
+00:43.208 --> 00:44.804
+A second micro bit appears.
+
+00:44.804 --> 00:47.936
+Press A again, and the number shows on the other one.
+
+00:52.972 --> 00:57.608
+Download the same code to both micro bits, and test them close together first.

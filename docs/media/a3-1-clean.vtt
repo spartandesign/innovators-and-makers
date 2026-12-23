@@ -1,0 +1,43 @@
+WEBVTT
+
+00:01.592 --> 00:02.552
+This code works.
+
+00:02.552 --> 00:04.353
+It blinks a heart three times.
+
+00:04.353 --> 00:06.634
+But it is long, and it repeats itself.
+
+00:07.042 --> 00:08.392
+Look for the pattern.
+
+00:08.392 --> 00:10.065
+Show, pause, clear, pause.
+
+00:10.065 --> 00:12.251
+The same four blocks, three times.
+
+00:12.644 --> 00:16.851
+First, pull off the extra copies, and drag them to the drawers to delete them.
+
+00:18.911 --> 00:19.523
+Tap Loops.
+
+00:19.523 --> 00:23.137
+Drag repeat into the button block, above the first picture.
+
+00:24.497 --> 00:26.958
+Move the four blocks inside the repeat.
+
+00:28.052 --> 00:29.657
+Change four to three.
+
+00:29.657 --> 00:30.573
+Now test it.
+
+00:36.112 --> 00:38.860
+Same result, but shorter and easier to read.
+
+00:38.860 --> 00:40.046
+That is clean code.

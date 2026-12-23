@@ -1,0 +1,52 @@
+WEBVTT
+
+00:01.793 --> 00:04.064
+Now let the sensor control something.
+
+00:04.064 --> 00:07.256
+When I turn the dial past fifty, the light turns on.
+
+00:07.660 --> 00:08.479
+Open Logic.
+
+00:08.479 --> 00:10.935
+Drag if, then, else into forever.
+
+00:13.352 --> 00:15.657
+Drag a compare block where it says true.
+
+00:20.264 --> 00:23.964
+From the Hummingbird drawer, drag the sensor block to the left side.
+
+00:31.288 --> 00:31.957
+Choose dial.
+
+00:31.957 --> 00:34.743
+Then choose greater than, and type your threshold.
+
+00:40.098 --> 00:43.199
+Under then, add an LED at one hundred percent.
+
+00:43.199 --> 00:45.288
+Under else, add an LED at zero.
+
+00:53.846 --> 00:55.491
+Add a short pause at the end.
+
+00:55.491 --> 00:57.704
+It gives the kit time between readings.
+
+01:00.661 --> 01:01.793
+Test it on the kit.
+
+01:01.793 --> 01:04.057
+Go above your threshold, and below it.
+
+01:04.057 --> 01:04.713
+Check both.
+
+01:05.108 --> 01:05.727
+Your turn.
+
+01:05.727 --> 01:08.641
+Use a different sensor, and your own threshold.

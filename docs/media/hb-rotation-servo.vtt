@@ -1,0 +1,52 @@
+WEBVTT
+
+00:01.624 --> 00:04.287
+A rotation servo keeps spinning, like a wheel.
+
+00:04.287 --> 00:06.256
+You give it a speed, not an angle.
+
+00:06.670 --> 00:07.490
+Safety first.
+
+00:07.490 --> 00:10.581
+If your servo has a wheel, lift it off the table.
+
+00:10.969 --> 00:12.681
+Open the Hummingbird drawer.
+
+00:12.681 --> 00:15.371
+Drag Rotation Servo into the button A block.
+
+00:16.597 --> 00:18.429
+Set the speed to forty percent.
+
+00:18.880 --> 00:20.942
+A pause sets how long it spins.
+
+00:20.942 --> 00:22.805
+Two thousand is two seconds.
+
+00:28.069 --> 00:30.567
+If we stop here, it will spin forever.
+
+00:30.567 --> 00:33.000
+So add one more rotation servo block.
+
+00:33.000 --> 00:34.577
+Zero percent means stop.
+
+00:35.520 --> 00:36.071
+Press A.
+
+00:36.071 --> 00:38.829
+It spins for two seconds, then it stops.
+
+00:39.742 --> 00:40.334
+Your turn.
+
+00:40.334 --> 00:41.636
+Try a different speed.
+
+00:41.636 --> 00:44.537
+Then try a negative number, and see what changes.

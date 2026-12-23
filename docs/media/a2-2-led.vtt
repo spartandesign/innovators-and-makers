@@ -1,0 +1,43 @@
+WEBVTT
+
+00:01.590 --> 00:04.722
+Let's blink an LED that is wired to pin zero.
+
+00:05.137 --> 00:06.886
+Tap Advanced, then Pins.
+
+00:10.676 --> 00:13.254
+Drag digital write pin into forever.
+
+00:14.188 --> 00:15.975
+Change the zero to a one.
+
+00:15.975 --> 00:16.904
+One means on.
+
+00:17.314 --> 00:19.149
+Tap Basic, and add a pause.
+
+00:28.270 --> 00:30.285
+Now add another digital write.
+
+00:30.285 --> 00:31.428
+Leave it at zero.
+
+00:31.428 --> 00:32.435
+Zero means off.
+
+00:35.235 --> 00:37.113
+Add one more pause at the end.
+
+00:46.316 --> 00:48.522
+In the simulator, watch pin zero.
+
+00:48.522 --> 00:49.859
+It turns on and off.
+
+00:50.815 --> 00:51.411
+Your turn.
+
+00:51.411 --> 00:55.107
+Make your two pauses different, and see how the blink changes.

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:01.600 --> 00:04.815
+A position servo moves to an angle, and holds still.
+
+00:04.815 --> 00:05.990
+Let's make it wave.
+
+00:06.388 --> 00:08.043
+Open the Hummingbird drawer.
+
+00:08.043 --> 00:11.648
+Scroll down, and drag Position Servo into the button A block.
+
+00:13.421 --> 00:14.391
+Check the port.
+
+00:14.391 --> 00:17.884
+Mine says one, so my servo is plugged into servos one.
+
+00:18.288 --> 00:22.169
+The other number is the angle, from zero to one hundred eighty degrees.
+
+00:22.169 --> 00:23.535
+I will start with thirty.
+
+00:23.946 --> 00:26.867
+Add a pause, so the servo has time to get there.
+
+00:32.959 --> 00:36.571
+Add another position servo block, and set it to one hundred fifty.
+
+00:42.476 --> 00:42.944
+Press A.
+
+00:42.944 --> 00:47.399
+It moves to thirty, waits, then moves to one hundred fifty, and holds there.
+
+00:47.811 --> 00:49.839
+Test with nothing attached first.
+
+00:49.839 --> 00:53.833
+If it buzzes or pushes against something, choose a smaller angle.
+
+00:54.241 --> 00:54.901
+Your turn.
+
+00:54.901 --> 00:57.671
+Pick two angles, and make your servo move.

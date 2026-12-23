@@ -1,0 +1,46 @@
+WEBVTT
+
+00:01.643 --> 00:04.604
+One micro bit can make another one do something.
+
+00:04.604 --> 00:06.023
+That is remote control.
+
+00:06.441 --> 00:08.568
+Here, button A sends the number one.
+
+00:08.568 --> 00:11.168
+Now we choose what the other micro bit does.
+
+00:11.567 --> 00:12.315
+Tap Logic.
+
+00:12.315 --> 00:15.379
+Put an if block inside on radio received.
+
+00:16.931 --> 00:18.118
+Add a compare block.
+
+00:18.118 --> 00:21.975
+Drag received number to the left side, and type one on the right.
+
+00:29.047 --> 00:31.197
+Inside, put the output you want.
+
+00:31.197 --> 00:32.608
+I am using a picture.
+
+00:32.608 --> 00:35.497
+You could use an LED, a buzzer, or a servo.
+
+00:35.899 --> 00:36.406
+Test it.
+
+00:36.406 --> 00:38.684
+Press A on one, and watch the other.
+
+00:46.801 --> 00:47.549
+Your turn.
+
+00:47.549 --> 00:50.919
+Use the switch you built in 2.1 as the input.

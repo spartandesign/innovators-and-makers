@@ -1,0 +1,43 @@
+WEBVTT
+
+00:01.854 --> 00:04.733
+A tri color LED is three lights in one.
+
+00:04.733 --> 00:06.284
+Red, green, and blue.
+
+00:06.693 --> 00:08.488
+Open the Hummingbird drawer.
+
+00:08.488 --> 00:10.861
+Drag Tri LED into the button A block.
+
+00:12.187 --> 00:13.498
+You get three numbers.
+
+00:13.498 --> 00:17.252
+Each one is how bright that color is, from zero to one hundred.
+
+00:17.661 --> 00:18.498
+I want orange.
+
+00:18.498 --> 00:21.129
+I will use a lot of red, and a little green.
+
+00:22.729 --> 00:25.107
+When I press A, the light turns orange.
+
+00:25.613 --> 00:28.598
+For button B, add another Tri LED block.
+
+00:28.598 --> 00:30.613
+Zero, zero, zero means off.
+
+00:32.103 --> 00:33.917
+Press B, and it turns off.
+
+00:34.513 --> 00:35.126
+Your turn.
+
+00:35.126 --> 00:38.193
+Mix two colors, and write down your three numbers.

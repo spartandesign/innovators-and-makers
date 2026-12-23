@@ -1,0 +1,67 @@
+WEBVTT
+
+00:01.506 --> 00:03.951
+This rover drives forward and never stops.
+
+00:03.951 --> 00:06.746
+Let's teach it to stop before it hits something.
+
+00:07.157 --> 00:07.913
+Open Logic.
+
+00:07.913 --> 00:11.417
+Drag if, then, else into forever, above the wheels.
+
+00:12.409 --> 00:14.699
+Drag a compare block where it says true.
+
+00:14.699 --> 00:16.874
+Then add the sensor block on the left.
+
+00:28.131 --> 00:29.140
+Choose distance.
+
+00:29.140 --> 00:31.600
+Now the sensor measures in centimeters.
+
+00:31.998 --> 00:34.620
+Choose less than, and type a stop distance.
+
+00:34.620 --> 00:35.718
+I am using twenty.
+
+00:36.996 --> 00:40.412
+If something is closer than twenty, both wheels go to zero.
+
+00:50.523 --> 00:51.788
+If not, keep driving.
+
+00:51.788 --> 00:54.016
+Move the two wheel blocks under else.
+
+00:54.426 --> 00:58.207
+One number is negative, because the two motors face opposite ways.
+
+00:58.626 --> 01:01.136
+Hold the wheels off the table, and test it.
+
+01:01.136 --> 01:02.362
+Move your hand close.
+
+01:02.362 --> 01:03.296
+The wheels stop.
+
+01:03.714 --> 01:04.435
+Your turn.
+
+01:04.435 --> 01:07.390
+What should your rover do after it stops?
+
+01:07.390 --> 01:07.966
+Back up?
+
+01:07.966 --> 01:08.327
+Turn?
+
+01:08.327 --> 01:09.696
+That part is yours.

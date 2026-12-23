@@ -1,0 +1,40 @@
+WEBVTT
+
+00:01.791 --> 00:04.365
+Sometimes you need three choices, not two.
+
+00:04.365 --> 00:05.713
+For that, use else if.
+
+00:06.176 --> 00:08.375
+Drag if, then, else into forever.
+
+00:11.608 --> 00:13.481
+Tap the plus sign at the bottom.
+
+00:13.481 --> 00:14.592
+It adds an else if.
+
+00:14.993 --> 00:19.001
+Put a compare block in the first space, and another one in the second space.
+
+00:28.346 --> 00:31.692
+Add analog read pin to the left side of each one.
+
+00:42.537 --> 00:44.904
+Type your two limits, small number first.
+
+00:44.904 --> 00:47.270
+I am using three hundred and six hundred.
+
+00:47.677 --> 00:51.799
+The code checks from the top, and it stops at the first one that is true.
+
+00:51.799 --> 00:53.550
+If none are true, it uses else.
+
+00:54.006 --> 00:55.918
+Now put a picture in each space.
+
+00:55.918 --> 00:58.426
+Use the numbers from your own sensor test.
