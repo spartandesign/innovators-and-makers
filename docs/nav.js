@@ -181,3 +181,70 @@ const BOOK = [
   if (pager && i >= 0) pager.innerHTML = side(flat[i - 1], "prev", "← Previous") + side(flat[i + 1], "next", "Next →");
   document.getElementById("menuBtn").addEventListener("click", function () { this.setAttribute("aria-expanded", toc.classList.toggle("open")); });
 })();
+
+// Sections that open and close with a tap. Without JavaScript, everything stays open.
+(function () {
+  const secs = [...document.querySelectorAll(".prose .sec")];
+  if (secs.length < 3) return;
+  const key = "im-open-" + location.pathname.split("/").pop();
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+  const items = [];
+  const save = () => { try { localStorage.setItem(key, JSON.stringify(items.filter(i => i.isOpen()).map(i => i.id))); } catch (e) {} };
+  // head = the element that holds the title, body = what opens and closes
+  function fold(id, head, body, open) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "fold"; b.append(...head.childNodes); head.append(b);
+    body.id = "fold-" + id; b.setAttribute("aria-controls", body.id);
+    const item = { id, body, isOpen: () => !body.hidden, set(on) {
+      body.hidden = !on; b.setAttribute("aria-expanded", on);
+      if (!on) body.querySelectorAll("video").forEach(v => v.pause());
+      label();
+    } };
+    b.addEventListener("click", () => { item.set(body.hidden); save(); });
+    items.push(item); item.first = saved ? saved.includes(id) : open;
+    return item;
+  }
+  const all = document.createElement("button");
+  all.type = "button"; all.className = "speed";
+  const label = () => { all.textContent = items.every(i => i.isOpen()) ? "Close all sections" : "Open all sections"; };
+  const hasPlan = !!document.getElementById("days");
+  secs.forEach((sec, n) => {
+    const h = sec.querySelector("h2"), body = document.createElement("div");
+    body.className = "sec__b"; body.append(...[...sec.children].slice(1)); sec.append(body);
+    const item = fold(h.id, h, body, hasPlan ? h.id === "days" : n === 0);
+    // Tapping Listen opens the section, so students can follow along.
+    const l = sec.querySelector(".sec__h .listen");
+    if (l) l.addEventListener("click", () => { item.set(true); save(); });
+  });
+  const days = [...document.querySelectorAll(".plan .session")];
+  if (days.length > 1) days.forEach((d, n) => {
+    const body = document.createElement("div"); body.append(...[...d.children].slice(1)); d.append(body);
+    fold("day" + (n + 1), d.querySelector(".session__head"), body, n === 0);
+  });
+  items.forEach(i => i.set(i.first));
+  document.body.classList.add("has-folds");
+  const start = document.querySelector(".start");
+  if (start) start.append(all);
+  all.addEventListener("click", () => { const on = !items.every(i => i.isOpen()); items.forEach(i => i.set(on)); save(); });
+  // Links to a section open it first.
+  function show(hash) {
+    let t = null;
+    try { t = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) {}
+    if (!t) return;
+    const sec = t.closest(".sec");
+    items.forEach(i => { if (i.body.contains(t) || (sec && sec.contains(i.body) && i.body.parentNode === sec)) i.set(true); });
+    save(); t.scrollIntoView({ behavior: "instant", block: "start" });
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) { e.preventDefault(); history.pushState(null, "", a.getAttribute("href")); show(a.getAttribute("href")); }
+  });
+  addEventListener("popstate", () => show(location.hash));
+  addEventListener("hashchange", () => show(location.hash));
+  show(location.hash);
+  addEventListener("load", () => show(location.hash));
+  let was = [];
+  addEventListener("beforeprint", () => { was = items.filter(i => !i.isOpen()); was.forEach(i => i.set(true)); });
+  addEventListener("afterprint", () => was.forEach(i => i.set(false)));
+})();
