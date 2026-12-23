@@ -19,11 +19,6 @@ const BOOK = [
     "file": "toolkit.html"
    },
    {
-    "n": "5",
-    "title": "Cardboard Tools",
-    "file": "tools.html"
-   },
-   {
     "n": "?",
     "title": "Which micro:bit Do I Have?",
     "file": "which-microbit.html"
@@ -32,6 +27,11 @@ const BOOK = [
     "n": "★",
     "title": "The Final Project Choices",
     "file": "final-project.html"
+   },
+   {
+    "n": "HB?",
+    "title": "Hummingbird Code Help",
+    "file": "hb-code.html"
    }
   ]
  },
@@ -119,6 +119,11 @@ const BOOK = [
     "file": "hb-sensors.html"
    },
    {
+    "n": "✂",
+    "title": "Cardboard Tools",
+    "file": "tools.html"
+   },
+   {
     "n": "2.4",
     "title": "Secrets and Safes",
     "file": "p2-4.html"
@@ -137,11 +142,6 @@ const BOOK = [
     "n": "HB5",
     "title": "Present Your Rover",
     "file": "hb-presentation.html"
-   },
-   {
-    "n": "HB?",
-    "title": "Hummingbird Code Help",
-    "file": "hb-code.html"
    }
   ]
  },
@@ -174,7 +174,7 @@ const BOOK = [
 (function () {
   const cur = document.body.dataset.chapter, flat = BOOK.flatMap(u => u.chapters), toc = document.getElementById("toc");
   const link = (c) => `<a href="${c.file}"${c.n === cur ? ' aria-current="page"' : ""}><span class="num">${c.n}</span><span>${c.title}</span></a>`;
-  toc.innerHTML = '<p class="toc__head">Contents</p><div class="toc__unit"><a href="index.html"><span class="num">▣</span><span>Home</span></a></div>' +
+  toc.innerHTML = `<p class="toc__head">Contents</p><div class="toc__unit"><a href="index.html"${cur === "index" ? ' aria-current="page"' : ""}><span class="num">▣</span><span>Home</span></a></div>` +
     BOOK.map(u => `<div class="toc__unit"><span class="unit-label">${u.unit}</span>${u.chapters.map(link).join("")}</div>`).join("");
   const i = flat.findIndex(c => c.n === cur), side = (c, k, t) => c ? `<a class="${k}" href="${c.file}"><span class="dir">${t}</span><span class="name">${c.n} ${c.title}</span></a>` : '<span class="ph"></span>';
   const pager = document.getElementById("pager");
