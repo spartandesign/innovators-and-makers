@@ -137,6 +137,28 @@ D.rover=function(h){
  function dr(){var x=200+d*4;wa.setAttribute('x',x);be.setAttribute('d','M192 128H'+x);t.setAttribute('x',(192+x)/2);t.textContent=d+' cm';var st=d<q;l.setAttribute('fill',st?'#C0392B':'#2E8B57');o(st?d+' is less than '+q+'. The rover stops.':d+' is not less than '+q+'. The rover keeps driving.')}
  var c=ctl(h),r=range(c,'Move the wall',80,function(x){d=x;dr()});r.min=5;r.max=100;r.value=80;var r2=range(c,'Change stopDistance',30,function(x){q=x;dr()});r2.min=5;r2.max=80;r2.value=30;o=say(h);dr();(function f(){if(d>=q&&!calm){a+=4;w.forEach(function(g,i){g.setAttribute('transform','rotate('+a+' '+[90,160][i]+' 155)')})}requestAnimationFrame(f)})()};
 /*@2end*/
+/*@3*/
+/* a flowchart becomes code, one shape at a time */
+D.fcode=function(h){
+ var s=svg(h,640,400,'On the left, a flowchart for a blink. On the right, the matching blocks'),F=[],B=[];txt(s,140,26,'Your flowchart',{z:18,w:800,c:'#1F3864'});txt(s,470,26,'Your blocks',{z:18,w:800,c:'#1F3864'});
+ F.push(box(s,80,42,120,40,'Start',{r:20}));['Heart on','Wait 1 second','Heart off','Wait 1 second'].forEach(function(t,i){arrow(s,140,82+i*66+(i?4:0),140,108+i*66);F.push(box(s,60,108+i*66+2,160,42,t,{r:4}))});
+ el(s,'path',{d:'M140 350V376H28V96H132',fill:'none',stroke:'#8A94A3','stroke-width':4,'stroke-linejoin':'round'});el(s,'path',{d:'M122 88L134 96L122 104',fill:'none',stroke:'#8A94A3','stroke-width':4});
+ el(s,'path',{d:'M330 48h200v44h-170v230h170v34h-200z',fill:'#1777D1'});txt(s,345,77,'forever',{a:'start',z:18,c:'#fff'});B.push(null);
+ ['show leds (heart)','pause 1000','clear screen','pause 1000'].forEach(function(t,i){B.push(box(s,362,98+i*56,220,48,t,{r:6,f:'#CFE4F8',s:'#0F5CA6'}))});
+ walk(h,['Read the flowchart from the top. The loop arrow means it repeats, so the code uses forever.','Heart on is an action. It becomes show leds.','Wait 1 second becomes pause 1000. One thousand milliseconds is one second.','Heart off becomes clear screen.','Wait again. Without this pause, the off part is too fast to see.'],function(i){F.forEach(function(b,j){b.r.setAttribute('fill',j==i?ON:'#F2F7FC');b.r.setAttribute('stroke',j==i?HI:'#2E75B6')});B.forEach(function(b,j){if(b){b.r.setAttribute('fill',j==i?ON:'#CFE4F8');b.r.setAttribute('stroke',j==i?HI:'#0F5CA6')}})})};
+/* follow the wires in a diagram */
+D.wire=function(h){
+ var s=svg(h,640,330,'A sensor circuit. Red from 3V to the sensor, yellow from pin 0 to the middle, black from GND to the resistor'),W=[];
+ el(s,'rect',{x:20,y:250,width:600,height:64,rx:12,fill:'#1B2530'});[[120,'0'],[330,'3V'],[540,'GND']].forEach(function(p){el(s,'rect',{x:p[0]-34,y:258,width:68,height:46,rx:6,fill:'#D9A400'});txt(s,p[0],288,p[1],{z:20,w:800})});
+ [['M330 256V130H300','#C0392B'],['M120 256V130','#D9A400'],['M540 256V56H400','#333C48']].forEach(function(w){W.push(el(s,'path',{d:w[0],fill:'none',stroke:w[1],'stroke-width':8,'stroke-linecap':'round','stroke-linejoin':'round'}))});
+ el(s,'path',{d:'M120 130H190M120 130V56H270',fill:'none',stroke:'#8A94A3','stroke-width':6,'stroke-linejoin':'round'});box(s,180,103,120,54,'Sensor',{f:'#E9EEF5',s:'#1F3864'});box(s,270,32,130,48,'Resistor',{f:'#F3DDB3',s:'#8A5400'});var d=el(s,'circle',{cx:120,cy:130,r:12,fill:'#D9A400',stroke:'#1A1A1A','stroke-width':2});
+ walk(h,['Start by finding the parts. This circuit has a sensor, a resistor, and three pins. Then follow one wire at a time.','Red is power. It goes from 3V to one leg of the sensor.','Yellow is the signal. It goes from pin 0 to the other leg. The dot means three things are joined here: the yellow wire, the sensor, and the resistor.','Black is ground. It goes from GND to the other end of the resistor. Now the path is complete.'],function(i){W.forEach(function(w,j){w.setAttribute('opacity',i==0||i==j+1?1:.22)});d.setAttribute('r',i==2?17:12)})};
+/* choose a tool */
+D.tool=function(h){
+ var Q=[['You need to cut a curve out of thin cardboard.',['Scissors','Screwdriver','Glue gun'],0,'Scissors are great for curves. Turn the cardboard, not your hand.'],['You want to check where a part fits before you make it permanent.',['Glue gun','Masking tape','Box cutter'],1,'Tape comes off, so you can move the part. Glue it only after you test.'],['You need a hole in the middle of a box wall.',['Pull hard with scissors','Do it alone with a craft knife','Mark it, then ask your teacher'],2,'Inside cuts need a blade. Draw the line, and cut only with your teacher beside you.'],['The glue gun is jammed.',['Pull the glue stick out the back','Set it on the stand and tell your teacher','Touch the tip to check it'],1,'The tip and the glue are hot. Put it on the stand and get help.'],['A craft knife rolls off the table.',['Catch it','Step back and let it fall','Stop it with your foot'],1,'Never catch a falling knife. Step back, then tell your teacher.'],['You need bare metal on the end of a wire.',['Your teeth','A craft knife','Wire strippers'],2,'Wire strippers cut only the plastic. Make sure the wire is not connected to power.']],i=0;
+ var q=document.createElement('p');q.className='demo__q';h.appendChild(q);var c=ctl(h),o=say(h),n=ctl(h);
+ function up(){q.textContent=(i+1)+' of '+Q.length+'. '+Q[i][0];c.innerHTML='';n.innerHTML='';o('What should you use or do?');Q[i][1].forEach(function(t,j){var b=button(c,t,function(){if(j==Q[i][2]){o('Yes. '+Q[i][3]);if(!n.firstChild)button(n,i==Q.length-1?'Start over':'Next question',function(){i=(i+1)%Q.length;up()})}else o('Not that one. Think about what is safest, and try again.')});b.className+=' alt'})}up()};
+/*@3end*/
 document.querySelectorAll('[data-demo]').forEach(function(h){D[h.dataset.demo](h)});
 
 /* Listen buttons: one clip at a time, normal or slow */
