@@ -1,79 +1,82 @@
 WEBVTT
 
-00:01.645 --> 00:02.793
+00:01.702 --> 00:03.182
 This code has a bug.
 
-00:02.793 --> 00:06.066
+00:03.182 --> 00:07.400
 The happy face should blink three times when you press A.
 
-00:06.066 --> 00:07.789
+00:07.400 --> 00:09.619
 Let's see what it really does.
 
-00:08.268 --> 00:10.409
+00:10.052 --> 00:12.828
 It looks like the face just stays on.
 
-00:10.409 --> 00:11.624
+00:12.828 --> 00:14.403
 So we trace the code.
 
-00:11.624 --> 00:13.938
+00:14.403 --> 00:17.404
 That means we check one block at a time.
 
-00:14.339 --> 00:15.068
+00:17.817 --> 00:18.778
 Block one.
 
-00:15.068 --> 00:16.453
+00:18.778 --> 00:20.606
 Repeat three times.
 
-00:16.453 --> 00:17.619
+00:20.606 --> 00:22.145
 That is correct.
 
-00:18.053 --> 00:18.853
+00:22.545 --> 00:23.600
 Block two.
 
-00:18.853 --> 00:19.654
+00:23.600 --> 00:24.656
 Show icon.
 
-00:19.654 --> 00:21.095
+00:24.656 --> 00:26.557
 The face turns on.
 
-00:21.095 --> 00:22.376
+00:26.557 --> 00:28.246
 That is correct.
 
-00:22.772 --> 00:23.600
+00:28.664 --> 00:29.731
 Block three.
 
-00:23.600 --> 00:25.258
+00:29.731 --> 00:31.865
 Pause for half a second.
 
-00:25.258 --> 00:26.363
+00:31.865 --> 00:33.288
 That is correct.
 
-00:26.761 --> 00:27.444
+00:33.704 --> 00:34.592
 Block four.
 
-00:27.444 --> 00:28.252
+00:34.592 --> 00:35.642
 Clear screen.
 
-00:28.252 --> 00:29.433
+00:35.642 --> 00:37.176
 The face turns off.
 
-00:29.433 --> 00:34.591
+00:37.176 --> 00:43.876
 But then the loop starts again right away, and the face comes back too fast to see.
 
-00:34.591 --> 00:35.648
+00:43.876 --> 00:45.248
 We found the bug.
 
-00:36.066 --> 00:38.805
+00:45.667 --> 00:49.187
 To fix it, add a pause after clear screen.
 
-00:45.275 --> 00:46.220
+00:52.595 --> 00:57.017
+Make it five hundred, so the lights stay off for half a second.
+
+00:57.459 --> 00:58.715
 Test it again.
 
-00:46.220 --> 00:47.973
+00:58.715 --> 01:01.048
 Now it blinks three times.
 
-00:51.734 --> 00:53.719
+01:03.883 --> 01:06.470
 Write each block in your tracing chart.
 
-00:53.719 --> 00:55.602
+01:06.470 --> 01:08.924
 What does it do, and is that correct?

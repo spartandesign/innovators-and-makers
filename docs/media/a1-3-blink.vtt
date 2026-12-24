@@ -1,58 +1,58 @@
 WEBVTT
 
-00:01.671 --> 00:03.260
+00:01.753 --> 00:03.851
 Let's make your first blink.
 
-00:03.260 --> 00:06.212
+00:03.851 --> 00:07.747
 We want this to repeat, so we use the forever block.
 
-00:06.623 --> 00:07.503
+00:08.174 --> 00:09.324
 Tap Basic.
 
-00:07.503 --> 00:09.969
+00:09.324 --> 00:12.547
 Drag show LEDs into forever.
 
-00:12.342 --> 00:14.484
+00:13.850 --> 00:16.655
 Tap the squares to draw a picture.
 
-00:14.484 --> 00:15.870
+00:16.655 --> 00:18.470
 White squares turn on.
 
-00:16.274 --> 00:18.618
+00:18.881 --> 00:21.776
 Add a pause, so the picture stays on.
 
-00:23.076 --> 00:25.466
+00:25.713 --> 00:28.857
 Add clear screen, to turn the lights off.
 
-00:29.966 --> 00:31.347
+00:32.659 --> 00:34.460
 Now watch the simulator.
 
-00:31.347 --> 00:33.362
+00:34.460 --> 00:37.086
 It is not blinking the way we want.
 
-00:33.362 --> 00:35.894
+00:37.086 --> 00:40.388
 The lights turn off, and then right back on.
 
-00:36.300 --> 00:39.916
+00:40.855 --> 00:45.494
 We need one more pause, so the lights stay off long enough to see.
 
-00:42.634 --> 00:44.764
+00:47.818 --> 00:50.682
 Set both pauses to five hundred.
 
-00:44.764 --> 00:46.229
+00:50.682 --> 00:52.650
 That is half a second.
 
-00:47.434 --> 00:48.360
+00:53.057 --> 00:54.271
 Now it blinks.
 
-00:48.360 --> 00:49.682
+00:54.271 --> 00:56.005
 On, wait, off, wait.
 
-00:49.682 --> 00:50.739
+00:56.005 --> 00:57.393
 Then it repeats.
 
-00:51.131 --> 00:51.735
+00:57.809 --> 00:58.612
 Your turn.
 
-00:51.735 --> 00:55.058
+00:58.612 --> 01:03.031
 Draw your own picture, and choose your own pause times.

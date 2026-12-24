@@ -1,40 +1,61 @@
 WEBVTT
 
-00:01.791 --> 00:04.365
+00:01.481 --> 00:04.930
 Sometimes you need three choices, not two.
 
-00:04.365 --> 00:05.713
+00:04.930 --> 00:06.737
 For that, use else if.
 
-00:06.176 --> 00:08.375
+00:07.172 --> 00:10.023
 Drag if, then, else into forever.
 
-00:11.608 --> 00:13.481
+00:13.519 --> 00:16.007
 Tap the plus sign at the bottom.
 
-00:13.481 --> 00:14.592
+00:16.007 --> 00:17.485
 It adds an else if.
 
-00:14.993 --> 00:19.001
-Put a compare block in the first space, and another one in the second space.
+00:17.913 --> 00:21.211
+Drag a compare block into the first space.
 
-00:28.346 --> 00:31.692
-Add analog read pin to the left side of each one.
+00:21.211 --> 00:24.509
+This is the first question your code asks.
 
-00:42.537 --> 00:44.904
+00:25.571 --> 00:28.665
+Drag another one into the second space.
+
+00:28.665 --> 00:30.887
+That is the second question.
+
+00:33.133 --> 00:36.337
+Each question needs a sensor to read.
+
+00:36.337 --> 00:38.415
+Tap Advanced, then Pins.
+
+00:38.954 --> 00:44.069
+Drag analog read pin to the left side of the first question.
+
+00:44.500 --> 00:47.670
+Do the same thing for the second question.
+
+00:47.670 --> 00:50.388
+Both questions read the same sensor.
+
+00:51.191 --> 00:54.215
 Type your two limits, small number first.
 
-00:44.904 --> 00:47.270
+00:54.215 --> 00:57.238
 I am using three hundred and six hundred.
 
-00:47.677 --> 00:51.799
+00:57.677 --> 01:03.003
 The code checks from the top, and it stops at the first one that is true.
 
-00:51.799 --> 00:53.550
+01:03.003 --> 01:05.265
 If none are true, it uses else.
 
-00:54.006 --> 00:55.918
+01:05.790 --> 01:08.256
 Now put a picture in each space.
 
-00:55.918 --> 00:58.426
+01:08.256 --> 01:11.494
 Use the numbers from your own sensor test.

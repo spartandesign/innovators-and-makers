@@ -1,52 +1,73 @@
 WEBVTT
 
-00:01.793 --> 00:04.064
+00:02.907 --> 00:05.883
 Now let the sensor control something.
 
-00:04.064 --> 00:07.256
+00:05.883 --> 00:10.065
 When I turn the dial past fifty, the light turns on.
 
-00:07.660 --> 00:08.479
+00:10.582 --> 00:11.661
 Open Logic.
 
-00:08.479 --> 00:10.935
+00:11.661 --> 00:14.897
 Drag if, then, else into forever.
 
-00:13.352 --> 00:15.657
+00:19.858 --> 00:22.912
 Drag a compare block where it says true.
 
-00:20.264 --> 00:23.964
+00:30.195 --> 00:35.050
 From the Hummingbird drawer, drag the sensor block to the left side.
 
-00:31.288 --> 00:31.957
-Choose dial.
+00:35.050 --> 00:38.334
+Scroll to the bottom of the drawer to find it.
 
-00:31.957 --> 00:34.743
-Then choose greater than, and type your threshold.
+00:38.334 --> 00:41.547
+This block reads the number from your sensor.
 
-00:40.098 --> 00:43.199
-Under then, add an LED at one hundred percent.
+00:45.000 --> 00:47.616
+Choose dial in the first menu.
 
-00:43.199 --> 00:45.288
-Under else, add an LED at zero.
+00:49.657 --> 00:52.670
+Change the sign in the middle to greater than.
 
-00:53.846 --> 00:55.491
+00:53.884 --> 00:56.914
+Then type your threshold on the right.
+
+00:56.914 --> 00:58.031
+Mine is fifty.
+
+00:58.511 --> 01:00.837
+Under then, add an LED block.
+
+01:00.837 --> 01:04.366
+This is what happens when the answer is yes.
+
+01:07.901 --> 01:11.526
+Set it to one hundred percent, so the light turns on.
+
+01:12.040 --> 01:16.632
+Under else, add another LED block, and leave it at zero.
+
+01:16.632 --> 01:18.682
+That turns the light off.
+
+01:20.370 --> 01:22.443
 Add a short pause at the end.
 
-00:55.491 --> 00:57.704
+01:22.443 --> 01:25.230
 It gives the kit time between readings.
 
-01:00.661 --> 01:01.793
+01:31.260 --> 01:32.768
 Test it on the kit.
 
-01:01.793 --> 01:04.057
+01:32.768 --> 01:35.783
 Go above your threshold, and below it.
 
-01:04.057 --> 01:04.713
+01:35.783 --> 01:36.656
 Check both.
 
-01:05.108 --> 01:05.727
+01:37.216 --> 01:38.041
 Your turn.
 
-01:05.727 --> 01:08.641
+01:38.041 --> 01:41.917
 Use a different sensor, and your own threshold.

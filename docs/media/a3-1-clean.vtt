@@ -1,43 +1,43 @@
 WEBVTT
 
-00:01.592 --> 00:02.552
+00:01.900 --> 00:03.166
 This code works.
 
-00:02.552 --> 00:04.353
+00:03.166 --> 00:05.539
 It blinks a heart three times.
 
-00:04.353 --> 00:06.634
+00:05.539 --> 00:08.545
 But it is long, and it repeats itself.
 
-00:07.042 --> 00:08.392
+00:08.986 --> 00:10.761
 Look for the pattern.
 
-00:08.392 --> 00:10.065
+00:10.761 --> 00:12.958
 Show, pause, clear, pause.
 
-00:10.065 --> 00:12.251
+00:12.958 --> 00:15.831
 The same four blocks, three times.
 
-00:12.644 --> 00:16.851
+00:16.264 --> 00:21.819
 First, pull off the extra copies, and drag them to the drawers to delete them.
 
-00:18.911 --> 00:19.523
+00:23.770 --> 00:24.577
 Tap Loops.
 
-00:19.523 --> 00:23.137
+00:24.577 --> 00:29.341
 Drag repeat into the button block, above the first picture.
 
-00:24.497 --> 00:26.958
+00:30.413 --> 00:33.650
 Move the four blocks inside the repeat.
 
-00:28.052 --> 00:29.657
+00:34.114 --> 00:36.168
 Change four to three.
 
-00:29.657 --> 00:30.573
+00:36.168 --> 00:37.341
 Now test it.
 
-00:36.112 --> 00:38.860
+00:42.279 --> 00:45.886
 Same result, but shorter and easier to read.
 
-00:38.860 --> 00:40.046
+00:45.886 --> 00:47.444
 That is clean code.

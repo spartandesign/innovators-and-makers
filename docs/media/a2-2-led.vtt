@@ -1,43 +1,61 @@
 WEBVTT
 
-00:01.590 --> 00:04.722
+00:01.934 --> 00:06.033
 Let's blink an LED that is wired to pin zero.
 
-00:05.137 --> 00:06.886
+00:06.538 --> 00:08.856
 Tap Advanced, then Pins.
 
-00:10.676 --> 00:13.254
+00:13.465 --> 00:16.845
 Drag digital write pin into forever.
 
-00:14.188 --> 00:15.975
+00:18.694 --> 00:21.121
 Change the zero to a one.
 
-00:15.975 --> 00:16.904
+00:21.121 --> 00:22.383
 One means on.
 
-00:17.314 --> 00:19.149
-Tap Basic, and add a pause.
+00:22.849 --> 00:25.400
+The light needs time to stay on.
 
-00:28.270 --> 00:30.285
-Now add another digital write.
+00:25.400 --> 00:28.270
+Tap Basic, and add a pause under it.
 
-00:30.285 --> 00:31.428
-Leave it at zero.
+00:34.476 --> 00:36.134
+Make it five hundred.
 
-00:31.428 --> 00:32.435
+00:36.134 --> 00:37.871
+That is half a second.
+
+00:38.312 --> 00:40.044
+Now turn the light off.
+
+00:40.044 --> 00:44.789
+Go back to Pins, and add another digital write under the pause.
+
+00:48.201 --> 00:50.227
+Leave this one at zero.
+
+00:50.227 --> 00:51.549
 Zero means off.
 
-00:35.235 --> 00:37.113
+00:52.008 --> 00:54.361
 Add one more pause at the end.
 
-00:46.316 --> 00:48.522
+00:54.361 --> 00:58.438
+Without it, the light comes back on too fast to see.
+
+00:58.438 --> 01:02.908
+Use five hundred again, so on and off last the same time.
+
+01:06.298 --> 01:09.149
 In the simulator, watch pin zero.
 
-00:48.522 --> 00:49.859
+01:09.149 --> 01:10.877
 It turns on and off.
 
-00:50.815 --> 00:51.411
+01:11.825 --> 01:12.588
 Your turn.
 
-00:51.411 --> 00:55.107
+01:12.588 --> 01:17.317
 Make your two pauses different, and see how the blink changes.

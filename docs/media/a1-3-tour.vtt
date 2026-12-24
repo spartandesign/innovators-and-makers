@@ -1,49 +1,49 @@
 WEBVTT
 
-00:01.388 --> 00:02.412
+00:01.695 --> 00:03.000
 This is MakeCode.
 
-00:02.412 --> 00:03.678
+00:03.000 --> 00:04.613
 Here is a quick tour.
 
-00:04.074 --> 00:07.323
+00:05.046 --> 00:09.321
 On the left is a pretend micro bit, called the simulator.
 
-00:07.323 --> 00:09.660
+00:09.321 --> 00:12.396
 It runs your code before you download it.
 
-00:10.058 --> 00:11.872
+00:12.806 --> 00:15.132
 In the middle are the drawers.
 
-00:11.872 --> 00:14.110
+00:15.132 --> 00:18.001
 Each drawer holds blocks of one kind.
 
-00:14.501 --> 00:17.488
+00:18.401 --> 00:22.291
 Basic has blocks for lights, text, and pauses.
 
-00:17.884 --> 00:20.030
+00:22.719 --> 00:25.496
 Input has buttons and sensors.
 
-00:20.421 --> 00:21.803
+00:25.911 --> 00:27.751
 Loops repeats things.
 
-00:22.933 --> 00:24.065
+00:28.410 --> 00:29.930
 Can't find a block?
 
-00:24.065 --> 00:25.972
+00:29.930 --> 00:32.489
 Type its name in the search box.
 
-00:26.692 --> 00:28.623
+00:32.904 --> 00:35.463
 The big space is your workspace.
 
-00:28.623 --> 00:29.891
+00:35.463 --> 00:37.142
 Build your code here.
 
-00:31.555 --> 00:34.650
+00:37.845 --> 00:41.845
 Name your project at the bottom, so you can find it later.
 
-00:35.046 --> 00:36.761
+00:42.246 --> 00:44.500
 Now try the scavenger hunt.
 
-00:36.761 --> 00:39.301
+00:44.500 --> 00:47.840
 Open each drawer and see what is inside.

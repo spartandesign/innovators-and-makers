@@ -1,31 +1,49 @@
 WEBVTT
 
-00:01.928 --> 00:05.795
+00:01.754 --> 00:06.825
 In your final project, you may need the same action in many places.
 
-00:05.795 --> 00:07.700
+00:06.825 --> 00:09.322
 Build it one time, in a function.
 
-00:08.128 --> 00:10.059
+00:09.799 --> 00:12.237
 Tap Advanced, then Functions.
 
-00:10.059 --> 00:11.391
+00:12.237 --> 00:13.918
 Tap Make a Function.
 
-00:15.799 --> 00:17.764
+00:18.147 --> 00:20.428
 Name it alert, and tap Done.
 
-00:20.704 --> 00:22.151
-Put your action inside.
+00:23.485 --> 00:26.597
+Now put your action inside the function.
 
-00:22.151 --> 00:24.226
-I am using a picture and a pause.
+00:26.597 --> 00:28.698
+I am using a picture first.
 
-00:34.141 --> 00:38.531
-Now go back to Functions, and drag call alert into each place that needs it.
+00:31.474 --> 00:34.758
+Then I add a pause, so the picture stays on.
 
-00:46.335 --> 00:49.148
+00:39.106 --> 00:40.726
+Go back to Functions.
+
+00:40.726 --> 00:43.734
+There is a new block, named call alert.
+
+00:44.159 --> 00:45.955
+Drag it into button A.
+
+00:45.955 --> 00:48.567
+Now button A runs your function.
+
+00:48.999 --> 00:51.274
+Do the same thing for button B.
+
+00:51.274 --> 00:54.429
+You did not have to build the action again.
+
+00:55.174 --> 00:59.005
 If you change the function, it changes everywhere.
 
-00:49.148 --> 00:52.748
+00:59.005 --> 01:03.908
 Bring in what worked in Lesson two, and test one part at a time.

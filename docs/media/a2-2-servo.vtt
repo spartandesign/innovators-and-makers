@@ -1,46 +1,55 @@
 WEBVTT
 
-00:01.594 --> 00:04.282
+00:01.908 --> 00:05.358
 This is how to move a standard servo with a button.
 
-00:04.694 --> 00:06.084
+00:05.810 --> 00:07.662
 Get on button A pressed.
 
-00:10.384 --> 00:12.203
+00:11.502 --> 00:13.447
 Tap Advanced, then Pins.
 
-00:12.203 --> 00:14.324
-Drag servo write pin inside.
+00:13.447 --> 00:16.285
+This is where the servo blocks are.
 
-00:20.745 --> 00:21.767
+00:17.628 --> 00:21.572
+Drag servo write pin inside the button block.
+
+00:23.326 --> 00:24.623
 Type the angle.
 
-00:21.767 --> 00:23.811
+00:24.623 --> 00:27.218
 I am using forty five degrees.
 
-00:24.221 --> 00:27.081
+00:27.643 --> 00:31.323
 Press and hold the button block, and choose Duplicate.
 
-00:28.290 --> 00:29.191
-Move the copy.
+00:32.214 --> 00:34.867
+Move the copy, so you can see it.
 
-00:29.191 --> 00:31.507
-Change A to B, and change the angle.
+00:34.867 --> 00:36.394
+Then change A to B.
 
-00:36.871 --> 00:37.425
+00:38.986 --> 00:40.666
+Change the angle too.
+
+00:40.666 --> 00:44.107
+I am using one hundred thirty five degrees.
+
+00:44.535 --> 00:45.258
 Test it.
 
-00:37.425 --> 00:38.532
+00:45.258 --> 00:46.703
 Press A, then B.
 
-00:38.532 --> 00:41.786
+00:46.703 --> 00:50.947
 The servo in the simulator moves to each angle.
 
-00:44.600 --> 00:47.082
+00:52.302 --> 00:55.567
 A continuous servo uses the same block.
 
-00:47.082 --> 00:49.882
+00:55.567 --> 00:59.251
 But the number sets the speed and direction.
 
-00:49.882 --> 00:51.027
+00:59.251 --> 01:00.758
 Ninety means stop.

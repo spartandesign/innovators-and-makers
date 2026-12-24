@@ -1,28 +1,37 @@
 WEBVTT
 
-00:01.678 --> 00:03.546
+00:02.176 --> 00:04.663
 The micro bit can sense light.
 
-00:03.546 --> 00:04.854
+00:04.663 --> 00:06.404
 The LED grid does it.
 
-00:04.854 --> 00:08.031
+00:06.404 --> 00:10.632
 The numbers go from zero to two hundred fifty five.
 
-00:08.443 --> 00:10.481
+00:11.099 --> 00:13.726
 Drag show number into forever.
 
-00:13.903 --> 00:14.596
+00:17.240 --> 00:18.149
 Tap Input.
 
-00:14.596 --> 00:16.955
+00:18.149 --> 00:21.241
 Drag light level into show number.
 
-00:21.121 --> 00:25.656
-In the simulator, slide the yellow circle up for more light, and down for less.
+00:24.444 --> 00:27.679
+In the simulator, slide the yellow circle up.
 
-00:32.925 --> 00:35.881
+00:27.679 --> 00:30.913
+That means more light, so the number goes up.
+
+00:31.393 --> 00:32.911
+Now slide it down.
+
+00:32.911 --> 00:35.948
+Less light, so the number goes down.
+
+00:36.371 --> 00:40.376
 On your real micro bit, cover the lights with your hand.
 
-00:35.881 --> 00:37.305
+00:40.376 --> 00:42.307
 What happens to the number?

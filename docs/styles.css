@@ -507,6 +507,7 @@ ol.big li::before{content:counter(n);position:absolute;left:0;top:6px;width:32px
 .mission__box{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;}.mission__box--goal{border-color:var(--navy);box-shadow:inset 4px 0 0 var(--navy);}
 .mission__box h3{margin:0 0 6px;font-size:17px;color:var(--navy);}.mission__box ul{margin:0;padding-left:18px;font-size:16px;}.mission__box li{margin:4px 0;}
 @media (max-width:700px){.mission__grid{grid-template-columns:1fr;}}
+.session__say{padding:10px 14px 0;}
 .plan__intro{color:var(--gray);font-size:16px;}.prose .plan{display:grid;grid-template-columns:1fr;gap:12px;margin:8px 0 18px;}
 .session{border:1px solid var(--rule);border-radius:12px;background:#fff;overflow:hidden;}.prose .session__head{margin:0;background:var(--navy);color:#fff;font-weight:800;padding:8px 14px;font-size:17px;}
 .prose .steps{list-style:none;counter-reset:st;margin:0;padding:6px 10px 4px;}.prose .steps li{counter-increment:st;display:grid;grid-template-columns:auto 60px 1fr;gap:10px;align-items:baseline;padding:8px 4px;margin:0;border-bottom:1px dashed var(--rule);font-size:17px;}

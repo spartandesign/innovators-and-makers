@@ -1,46 +1,67 @@
 WEBVTT
 
-00:01.604 --> 00:04.780
+00:01.980 --> 00:06.206
 Your user must be able to turn the alarm on and off.
 
-00:04.780 --> 00:06.552
+00:06.206 --> 00:08.564
 A variable can remember that.
 
-00:06.552 --> 00:07.773
+00:08.564 --> 00:10.190
 Mine is named armed.
 
-00:08.184 --> 00:10.401
+00:10.665 --> 00:13.623
 When armed is one, the alarm is on.
 
-00:10.401 --> 00:11.605
+00:13.623 --> 00:15.229
 Button A does that.
 
-00:11.605 --> 00:13.316
+00:15.229 --> 00:17.511
 Let's copy it for button B.
 
-00:13.738 --> 00:16.244
+00:17.956 --> 00:21.194
 Change A to B, and set armed to zero.
 
-00:16.244 --> 00:18.004
+00:21.194 --> 00:23.470
 Now B turns the alarm off.
 
-00:22.494 --> 00:24.779
-In forever, add an if and else block.
+00:27.343 --> 00:31.444
+The forever block checks the alarm again and again.
 
-00:24.779 --> 00:26.940
-The first question is, is it armed?
+00:31.444 --> 00:34.179
+Tap Logic, and add if, then, else.
 
-00:41.680 --> 00:43.599
+00:34.629 --> 00:37.449
+Add a compare block where it says true.
+
+00:37.449 --> 00:39.835
+This is where you ask a question.
+
+00:41.100 --> 00:43.892
+The question is, is the alarm on?
+
+00:43.892 --> 00:47.868
+Tap Variables, and drag armed to the left side.
+
+00:48.293 --> 00:50.638
+Type one on the right side.
+
+00:50.638 --> 00:53.764
+So now it says, if armed equals one.
+
+00:54.199 --> 00:56.669
 Put your sensor check inside then.
 
-00:43.599 --> 00:46.195
+00:56.669 --> 01:00.011
 For now, I am showing a picture when it is on.
 
-00:47.091 --> 00:49.026
+01:00.429 --> 01:02.858
 Under else, turn everything off.
 
-00:53.603 --> 00:54.688
-Press A to arm it.
+01:06.783 --> 01:07.510
+Test it.
 
-00:54.688 --> 00:56.074
-Press B to turn it off.
+01:07.510 --> 01:10.144
+Press A, and the alarm is on.
+
+01:12.381 --> 01:14.946
+Press B, and the alarm is off.

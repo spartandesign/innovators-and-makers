@@ -1,34 +1,34 @@
 WEBVTT
 
-00:02.007 --> 00:05.385
+00:02.047 --> 00:06.612
 Your copper tape switch can only be touching, or not touching.
 
-00:05.385 --> 00:07.074
+00:06.612 --> 00:08.895
 So we use a digital read block.
 
-00:07.471 --> 00:09.509
+00:09.380 --> 00:12.007
 Drag show number into forever.
 
-00:12.690 --> 00:14.439
+00:15.228 --> 00:17.546
 Tap Advanced, then Pins.
 
-00:18.091 --> 00:20.732
+00:21.056 --> 00:24.555
 Drag digital read pin into show number.
 
-00:21.425 --> 00:22.363
+00:24.962 --> 00:26.221
 Check the pin.
 
-00:22.363 --> 00:23.838
+00:26.221 --> 00:28.199
 The code reads P zero.
 
-00:23.838 --> 00:27.995
+00:28.199 --> 00:33.773
 So clip one strip to pin zero, and the other strip to 3 volts.
 
-00:28.409 --> 00:30.276
+00:34.220 --> 00:36.641
 Download it to your micro bit.
 
-00:30.276 --> 00:32.704
+00:36.641 --> 00:39.789
 Press the strips together, then let go.
 
-00:32.704 --> 00:34.198
+00:39.789 --> 00:41.727
 Write down both numbers.

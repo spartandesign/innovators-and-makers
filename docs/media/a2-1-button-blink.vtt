@@ -1,67 +1,67 @@
 WEBVTT
 
-00:01.290 --> 00:03.892
+00:02.115 --> 00:05.644
 Let's make a picture blink when you press a button.
 
-00:03.892 --> 00:04.963
+00:05.644 --> 00:07.097
 A button is an input.
 
-00:05.376 --> 00:06.035
+00:07.539 --> 00:08.399
 Tap Input.
 
-00:06.035 --> 00:07.681
+00:08.399 --> 00:10.548
 Find the block that says:
 
-00:07.681 --> 00:09.129
+00:10.548 --> 00:12.440
 on button, A, pressed.
 
-00:09.531 --> 00:11.204
+00:12.860 --> 00:14.908
 Drag it into the workspace.
 
-00:12.996 --> 00:13.761
+00:16.958 --> 00:17.952
 Tap Basic.
 
-00:13.761 --> 00:16.748
+00:17.952 --> 00:21.830
 Drag show icon inside the button block.
 
-00:18.787 --> 00:20.219
+00:23.484 --> 00:25.364
 Next, get a pause block.
 
-00:20.219 --> 00:22.068
+00:25.364 --> 00:27.793
 Pause makes the micro bit wait.
 
-00:22.068 --> 00:24.753
+00:27.793 --> 00:31.319
 That gives your eyes time to see the picture.
 
-00:25.612 --> 00:27.889
+00:31.735 --> 00:34.743
 Tap the number, and make it five hundred.
 
-00:27.889 --> 00:29.111
+00:34.743 --> 00:36.357
 That is half a second.
 
-00:29.519 --> 00:30.939
+00:36.935 --> 00:38.821
 Now add clear screen.
 
-00:30.939 --> 00:32.428
+00:38.821 --> 00:40.797
 The picture turns off.
 
-00:36.162 --> 00:37.795
+00:44.291 --> 00:46.444
 Test it in the simulator.
 
-00:37.795 --> 00:38.774
+00:46.444 --> 00:47.736
 Press button A.
 
-00:39.181 --> 00:40.976
+00:48.164 --> 00:50.560
 The heart turns on, then off.
 
-00:40.976 --> 00:42.090
+00:50.560 --> 00:52.046
 That is one blink.
 
-00:42.501 --> 00:43.064
+00:52.479 --> 00:53.228
 Your turn.
 
-00:43.064 --> 00:45.426
+00:53.228 --> 00:56.371
 Make your picture blink two times or more.
 
-00:45.426 --> 00:48.071
+00:56.371 --> 00:59.888
 Then use button B to blink a different picture.

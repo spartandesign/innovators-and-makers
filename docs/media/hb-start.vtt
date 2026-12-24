@@ -1,61 +1,61 @@
 WEBVTT
 
-00:01.531 --> 00:04.224
+00:02.140 --> 00:05.702
 Every Hummingbird program starts the same way.
 
-00:04.623 --> 00:06.613
+00:06.146 --> 00:08.804
 First, add the Hummingbird blocks.
 
-00:06.613 --> 00:09.129
+00:08.804 --> 00:12.166
 Tap Extensions, and search for Hummingbird.
 
-00:09.129 --> 00:11.587
+00:12.166 --> 00:15.449
 Pick Hummingbird Bit, not Hummingbird Duo.
 
-00:11.993 --> 00:13.227
+00:15.906 --> 00:17.520
 I already added mine.
 
-00:13.227 --> 00:15.929
+00:17.520 --> 00:21.055
 Now there is a new drawer, called Hummingbird.
 
-00:16.330 --> 00:16.898
+00:21.498 --> 00:22.245
 Open it.
 
-00:16.898 --> 00:19.525
+00:22.245 --> 00:25.703
 Drag Start Hummingbird into on start.
 
-00:21.858 --> 00:25.579
+00:28.640 --> 00:33.581
 This block turns on the connection between the micro bit and the kit.
 
-00:25.579 --> 00:27.899
+00:33.581 --> 00:36.661
 If you forget it, nothing on the kit works.
 
-00:28.312 --> 00:29.740
+00:37.102 --> 00:39.012
 Now test one part.
 
-00:29.740 --> 00:32.438
+00:39.012 --> 00:42.618
 Drag Hummingbird LED into forever.
 
-00:33.861 --> 00:35.341
+00:44.065 --> 00:45.961
 The first number is the port.
 
-00:35.341 --> 00:38.454
+00:45.961 --> 00:49.950
 That is the spot on the board where you plugged in the light.
 
-00:38.874 --> 00:42.930
+00:50.431 --> 00:55.724
 The second number is how bright it is, from zero to one hundred percent.
 
-00:42.930 --> 00:43.831
+00:55.724 --> 00:56.900
 Try one hundred.
 
-00:44.241 --> 00:47.123
+00:57.354 --> 01:01.109
 The simulator cannot show your kit, so I drew it here.
 
-00:47.123 --> 00:50.272
+01:01.109 --> 01:05.212
 On your kit, download the code, and look at the real light.
 
-00:50.694 --> 00:53.054
+01:05.698 --> 01:08.803
 If the light works, your kit is connected.
 
-00:53.054 --> 00:54.346
+01:08.803 --> 01:10.504
 You are ready to build.

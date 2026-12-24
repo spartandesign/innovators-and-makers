@@ -1,67 +1,94 @@
 WEBVTT
 
-00:01.506 --> 00:03.951
+00:02.658 --> 00:05.867
 This rover drives forward and never stops.
 
-00:03.951 --> 00:06.746
+00:05.867 --> 00:09.534
 Let's teach it to stop before it hits something.
 
-00:07.157 --> 00:07.913
+00:10.071 --> 00:11.056
 Open Logic.
 
-00:07.913 --> 00:11.417
+00:11.056 --> 00:15.624
 Drag if, then, else into forever, above the wheels.
 
-00:12.409 --> 00:14.699
+00:19.497 --> 00:22.654
 Drag a compare block where it says true.
 
-00:14.699 --> 00:16.874
-Then add the sensor block on the left.
+00:22.654 --> 00:25.575
+This is the question your rover asks.
 
-00:28.131 --> 00:29.140
+00:28.129 --> 00:30.901
+The rover needs a sensor to answer it.
+
+00:30.901 --> 00:34.913
+Open Hummingbird, and put the sensor block on the left.
+
+00:34.913 --> 00:37.393
+It is at the bottom of the drawer.
+
+00:37.393 --> 00:41.258
+The sensor tells the rover how far away something is.
+
+00:44.013 --> 00:45.329
 Choose distance.
 
-00:29.140 --> 00:31.600
+00:45.329 --> 00:48.536
 Now the sensor measures in centimeters.
 
-00:31.998 --> 00:34.620
-Choose less than, and type a stop distance.
+00:49.007 --> 00:53.631
+Choose less than, because a small number means something is close.
 
-00:34.620 --> 00:35.718
+00:54.129 --> 00:56.957
+Type a stop distance on the right.
+
+00:56.957 --> 00:58.454
 I am using twenty.
 
-00:36.996 --> 00:40.412
-If something is closer than twenty, both wheels go to zero.
+00:59.206 --> 01:03.820
+If something is closer than twenty, both wheels must stop.
 
-00:50.523 --> 00:51.788
+01:03.820 --> 01:06.843
+Put a rotation servo block under then.
+
+01:08.293 --> 01:10.173
+Zero percent means stop.
+
+01:10.173 --> 01:13.070
+Add another one for the second wheel.
+
+01:16.356 --> 01:21.627
+Change its port to two, because the second wheel is plugged into port two.
+
+01:22.108 --> 01:23.866
 If not, keep driving.
 
-00:51.788 --> 00:54.016
+01:23.866 --> 01:26.963
 Move the two wheel blocks under else.
 
-00:54.426 --> 00:58.207
+01:28.275 --> 01:33.513
 One number is negative, because the two motors face opposite ways.
 
-00:58.626 --> 01:01.136
+01:34.106 --> 01:37.400
 Hold the wheels off the table, and test it.
 
-01:01.136 --> 01:02.362
+01:37.400 --> 01:39.008
 Move your hand close.
 
-01:02.362 --> 01:03.296
+01:39.008 --> 01:40.234
 The wheels stop.
 
-01:03.714 --> 01:04.435
+01:40.805 --> 01:41.737
 Your turn.
 
-01:04.435 --> 01:07.390
+01:41.737 --> 01:45.562
 What should your rover do after it stops?
 
-01:07.390 --> 01:07.966
+01:45.562 --> 01:46.308
 Back up?
 
-01:07.966 --> 01:08.327
+01:46.308 --> 01:46.775
 Turn?
 
-01:08.327 --> 01:09.696
+01:46.775 --> 01:48.547
 That part is yours.

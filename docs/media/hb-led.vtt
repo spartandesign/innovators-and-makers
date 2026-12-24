@@ -1,49 +1,73 @@
 WEBVTT
 
-00:01.995 --> 00:03.974
+00:03.223 --> 00:05.747
 Let's change how bright a light is.
 
-00:03.974 --> 00:06.122
+00:05.747 --> 00:08.488
 It will be bright, then dim, then off.
 
-00:06.530 --> 00:09.041
+00:09.070 --> 00:12.408
 Start Hummingbird is already in on start.
 
-00:09.041 --> 00:12.410
+00:12.408 --> 00:16.885
 Open the Hummingbird drawer, and drag LED into forever.
 
-00:14.044 --> 00:15.564
+00:20.865 --> 00:22.733
 Set it to one hundred percent.
 
-00:16.530 --> 00:19.014
-Add a pause, so you have time to see it.
+00:24.626 --> 00:27.318
+The light needs time to stay on.
 
-00:19.014 --> 00:20.691
-One thousand is one second.
+00:27.318 --> 00:29.590
+Tap Basic, and add a pause.
 
-00:25.911 --> 00:29.625
-Add another LED block at twenty percent, and another pause.
+00:35.795 --> 00:37.385
+Type one thousand.
 
-00:42.483 --> 00:45.482
-Last, add one more LED block at zero percent.
+00:37.385 --> 00:39.064
+That is one second.
 
-00:45.482 --> 00:46.681
-That turns it off.
+00:39.574 --> 00:41.084
+Next, make it dim.
 
-00:46.681 --> 00:48.081
-It needs a pause too.
+00:41.084 --> 00:46.117
+Open Hummingbird, and add another LED block under the pause.
 
-00:57.203 --> 00:58.267
+00:48.440 --> 00:50.628
+Set this one to twenty percent.
+
+00:51.479 --> 00:55.611
+It needs a pause too, or it will change too fast to see.
+
+00:55.611 --> 01:00.703
+Go back to Basic, drag in another pause, and type one thousand again.
+
+01:04.686 --> 01:06.281
+Last, turn it off.
+
+01:06.281 --> 01:10.975
+Add one more LED block, and leave it at zero percent.
+
+01:14.176 --> 01:19.775
+Add one more pause, so the light stays off before it starts again.
+
+01:19.775 --> 01:21.980
+Use one thousand here too.
+
+01:21.980 --> 01:25.034
+Now all three parts last one second.
+
+01:28.186 --> 01:29.525
 Now it repeats.
 
-00:58.267 --> 00:59.473
+01:29.525 --> 01:31.042
 Bright, dim, off.
 
-00:59.473 --> 01:00.679
+01:31.042 --> 01:32.560
 Bright, dim, off.
 
-01:03.311 --> 01:03.902
+01:34.482 --> 01:35.259
 Your turn.
 
-01:03.902 --> 01:06.976
+01:35.259 --> 01:39.299
 Change the numbers, and make your own light pattern.

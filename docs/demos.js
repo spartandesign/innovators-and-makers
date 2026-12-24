@@ -163,7 +163,7 @@ document.querySelectorAll('[data-demo]').forEach(function(h){D[h.dataset.demo](h
 
 /* Listen buttons: one clip at a time, normal or slow */
 var au=new Audio(),cur=null,rate=1;try{rate=+localStorage.getItem('im-rate')||1}catch(e){}
-function set(b,on){if(!b)return;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);var l=b.querySelector('.l');if(l)l.textContent=on?'Pause':'Listen'}
+function set(b,on){if(!b)return;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);var l=b.querySelector('.l');if(l){b._t=b._t||l.textContent;l.textContent=on?'Pause':b._t}}
 document.querySelectorAll('[data-audio]').forEach(function(b){b.addEventListener('click',function(){
  if(cur===b&&!au.paused){au.pause();set(b,false);return}
  document.querySelectorAll('video').forEach(function(v){v.pause()});
