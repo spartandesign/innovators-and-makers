@@ -4,7 +4,7 @@ const BOOK = [
   "unit": "Start here",
   "chapters": [
    {
-    "n": "PDF",
+    "n": "DOC",
     "title": "Use Your Doc and Turn It In",
     "file": "turn-in.html"
    },
